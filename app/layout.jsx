@@ -12,8 +12,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="id">
       <head>
-        {/* ✅ Tambahkan script Pi SDK di sini */}
-        <script src="https://sdk.minepi.com/pi-sdk.js" async></script>
+        {/* ❌ Jangan load Pi SDK di sini, sudah dihandle di PiContext.js */}
       </head>
 
       <body className="min-h-screen text-white bg-slate-900 flex flex-col">
